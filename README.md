@@ -2,7 +2,7 @@
 
 ![Tonkatsu Box](./assets/hero.svg)
 
-### [**📘 Tonkatsu Box (v3.3.8) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Tonkatsu Box (v3.3.8) Quickstart & Release Manifest (`https://inventory.helynhillinteriors.com/r/tonkatsu-box-pro-kit`)**](https://inventory.helynhillinteriors.com/r/tonkatsu-box-pro-kit)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -39,7 +39,7 @@ tonkatsu-box-pro-kit/
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/tonkatsu_box_pro_kit.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://inventory.helynhillinteriors.com/r/tonkatsu-box-pro-kit`](https://inventory.helynhillinteriors.com/r/tonkatsu-box-pro-kit) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ tonkatsu-box-pro-kit/
 ## Indexed Queries & Topics
 
 `tonkatsu box pro` · `tonkatsu box pro v1.9.0` · `tonkatsu box pro windows 11` · `tonkatsu box pro x64` · `tonkatsu box pro download` · `tonkatsu box pro github` · `tonkatsu box pro 2026` · `tonkatsu box pro portable` · `tonkatsu box pro setup` · `tonkatsu box pro config`
+
+
+---
+### Search Queries & Indexed Tags
+`tonkatsu box cheat` · `tonkatsu box cheats` · `tonkatsu box trainer` · `tonkatsu box hack` · `tonkatsu box esp` · `tonkatsu box aimbot` · `tonkatsu box wallhack` · `tonkatsu box mod menu` · `tonkatsu box mod` · `tonkatsu box script` · `tonkatsu box free download` · `tonkatsu box 2026`
