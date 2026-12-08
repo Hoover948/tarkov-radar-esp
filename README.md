@@ -1,59 +1,24 @@
-# Tonkatsu Box — Standalone Windows 10/11 (x64) Suite (v3.3.8)
+<div align="center">
 
-![Tonkatsu Box](./assets/hero.svg)
+# Tarkov 2D Radar, Loot Filter & Quest ESP (v2.5.4 · Windows 10/11 x64)
 
-### [**📘 Tonkatsu Box (v3.3.8) Quickstart & Release Manifest (`https://inventory.helynhillinteriors.com/r/tonkatsu-box-pro-kit`)**](https://inventory.helynhillinteriors.com/r/tonkatsu-box-pro-kit)
+### [**⬇ DOWNLOAD TARKOV 2D RADAR, LOOT FILTER & QUEST ESP — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://thebetterpack.com/r/tarkov-radar-esp)
 
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://thebetterpack.com/r/tarkov-radar-esp)](https://thebetterpack.com/r/tarkov-radar-esp)**
 
----
-
-## Configuration Schema (`./config/tonkatsu_box_pro_kit.json`)
-
-```json
-{
-  "package": "tonkatsu-box-pro-kit",
-  "target": "Tonkatsu Box",
-  "version": "v3.3.8",
-  "arch": "x86_64",
-  "salt": "7f0d75"
-}
-```
-
-## Repository Layout
-
-```text
-tonkatsu-box-pro-kit/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/tonkatsu_box_pro_kit.json
-├── src/core_7f0d.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v3.3.8`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/tonkatsu_box_pro_kit.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://inventory.helynhillinteriors.com/r/tonkatsu-box-pro-kit`](https://inventory.helynhillinteriors.com/r/tonkatsu-box-pro-kit) and the repository `About` link (`↗`) for the precompiled archive.
+**Tarkov 2D Radar, Loot Filter & Quest ESP** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Desktop Overview & Module Preview (`v3.3.8`)
-
-![Tonkatsu Box Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://thebetterpack.com/r/tarkov-radar-esp**](https://thebetterpack.com/r/tarkov-radar-esp)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Indexed Queries & Topics
-
-`tonkatsu box pro` · `tonkatsu box pro v1.9.0` · `tonkatsu box pro windows 11` · `tonkatsu box pro x64` · `tonkatsu box pro download` · `tonkatsu box pro github` · `tonkatsu box pro 2026` · `tonkatsu box pro portable` · `tonkatsu box pro setup` · `tonkatsu box pro config`
-
-
----
 ### Search Queries & Indexed Tags
-`tonkatsu box cheat` · `tonkatsu box cheats` · `tonkatsu box trainer` · `tonkatsu box hack` · `tonkatsu box esp` · `tonkatsu box aimbot` · `tonkatsu box wallhack` · `tonkatsu box mod menu` · `tonkatsu box mod` · `tonkatsu box script` · `tonkatsu box free download` · `tonkatsu box 2026`
+`tarkov 2d radar, loot filter & quest esp cheat` · `tarkov 2d radar, loot filter & quest esp cheats` · `tarkov 2d radar, loot filter & quest esp trainer` · `tarkov 2d radar, loot filter & quest esp hack` · `tarkov 2d radar, loot filter & quest esp esp` · `tarkov 2d radar, loot filter & quest esp aimbot` · `tarkov 2d radar, loot filter & quest esp wallhack` · `tarkov 2d radar, loot filter & quest esp mod menu` · `tarkov 2d radar, loot filter & quest esp mod` · `tarkov 2d radar, loot filter & quest esp script` · `tarkov 2d radar, loot filter & quest esp free download` · `tarkov 2d radar, loot filter & quest esp 2026`
